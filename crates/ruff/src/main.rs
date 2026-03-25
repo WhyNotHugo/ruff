@@ -22,6 +22,7 @@ static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
         target_arch = "aarch64",
         target_arch = "powerpc64",
         target_arch = "riscv64"
+        target_arch = "s390x"
     )
 ))]
 #[global_allocator]
